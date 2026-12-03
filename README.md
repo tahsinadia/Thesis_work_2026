@@ -166,7 +166,7 @@ Predictions should not be interpreted as definitive evidence of an individual's 
 ## 👩‍💻 Author
 
 **Tahsina Hasnat Dia**
-**Rasidul Hoquec Chowdhury**
+
 
 Computer Science and Engineering  
 Leading University, Sylhet, Bangladesh
